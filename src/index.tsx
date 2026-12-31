@@ -32,7 +32,7 @@ I honestly don't know what you think about me or how you see me now. But one thi
 
 I'm sorry for all the mistakes I've made, for every time I hurt you, and for all the moments when I failed to understand you.
 
-And finally, Advance Happy Birthday, Kolukmoluk! 😂😂❤️`;
+And finally, Advance Happy New Year, Kolukmoluk! 😂😂❤️`;
 
 const LETTER_HEADING = "My Suppi,";
 const SIGNATURE = "By Akash❤️";
