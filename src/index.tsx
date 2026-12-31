@@ -579,7 +579,7 @@ function Letter({
 }) {
   const rootRef = useRef<HTMLElement>(null);
   const [unfolding, setUnfolding] = useState(!prefersReducedMotion());
-  const isPlaceholder = LOVE_MESSAGE === "Paste my complete personal message here";
+  const isPlaceholder = false;
   const lines = LOVE_MESSAGE.split(/\r?\n/);
 
   useEffect(() => {
